@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Endless Idea Board</title>
+</head>
+<body>
+
+<h1>Endless Ecosystem Idea Board</h1>
+
+<form id="ideaForm">
+  <input id="title" placeholder="Idea title" required><br><br>
+  <textarea id="desc" placeholder="Idea description" required></textarea><br><br>
+
+  <select id="type">
+    <option value="gap">Fill a Gap</option>
+    <option value="upgrade">Upgrade Existing</option>
+  </select><br><br>
+
+  <button type="submit">Submit Idea</button>
+</form>
+
+<hr>
+
+<h2>Ideas</h2>
+<div id="ideas"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
